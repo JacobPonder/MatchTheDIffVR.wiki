@@ -37,7 +37,11 @@ determined that the existing movement method(using the joystick on the oculus re
 ---------All logs prior to this line are based solely on memory
 
 5/10/2022
+
 making the Logs above. setup plans for the next 3 days.
+
 5/11/2022
+
+Not very motivated today, but was able to at least get the new portal system together.
 
 5/12/2022
