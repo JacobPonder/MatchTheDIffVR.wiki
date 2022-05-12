@@ -45,3 +45,11 @@ making the Logs above. setup plans for the next 3 days.
 Not very motivated today, but was able to at least get the new portal system together.
 
 5/12/2022
+
+got the implementation for the map swap that happens upon gaining a new stage, though i found many other issues including spawn locations being a problem. also the input mapping is being a bitch and wont update its bindings to allow me to test new functions in vr.
+
+5/17/2022
+
+5/18/2022
+
+5/19/2022
