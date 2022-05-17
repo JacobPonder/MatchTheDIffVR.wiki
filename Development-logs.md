@@ -46,9 +46,11 @@ Not very motivated today, but was able to at least get the new portal system tog
 
 5/12/2022
 
-got the implementation for the map swap that happens upon gaining a new stage, though i found many other issues including spawn locations being a problem. also the input mapping is being a bitch and wont update its bindings to allow me to test new functions in vr.
+got the implementation for the map swap that happens upon gaining a new stage, though I found many other issues including spawn locations being a problem. also the input mapping is being a bitch and wont update its bindings to allow me to test new functions in vr.
 
 5/17/2022
+
+attempting to fix spawn location options, though headset wasn't charged, so most of it was theoretical, once the head set charged I tried to figure out the big issue of input mapping being a bitch and not remapping, but I realized that the issue is out of my knowledge base, and I'm gonna need help from unreal slackers. while waiting for a reply from unreal slackers, I started work on the UI stuff, and turns out its not that difficult. at least the menu isn't. still need input stuff to work before I can test it, but at least I have something 
 
 5/18/2022
 
