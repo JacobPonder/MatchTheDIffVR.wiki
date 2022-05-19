@@ -56,3 +56,4 @@ attempting to fix spawn location options, though headset wasn't charged, so most
 made the wrist UI functionality, have yet to test it. no response from unreal slackers, may need help from friends. 
 
 5/19/2022
+major motivation slump not fun.
