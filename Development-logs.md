@@ -57,3 +57,14 @@ made the wrist UI functionality, have yet to test it. no response from unreal sl
 
 5/19/2022
 major motivation slump not fun.
+
+5/24/2022
+
+figured out that, in the steamvr.vrsettings under application.generated.ue.matchthediffvr-15973114.ue4editor.exe, I needed to set  oculus_touch_250820_NeedToUpdateAutosave_steamvrinput to true so that the inputs would update.
+once I got that working it was smooth-ish sailing, tp between houses worked, and now I need to fix puzzle interaction. found that the bulk of the puzzle interaction issues lie in the facet that they only activate upon release of the trigger. I also found a slight bug in that, when opening doors, the solution houses doors would rotate with the puzzles door. I fixed that, in theory, as the oculus battery was low.  also made adjustments to the flowerpot activation, as it still wasn't working.
+
+5/25/2022
+
+
+5/126/2022
+
