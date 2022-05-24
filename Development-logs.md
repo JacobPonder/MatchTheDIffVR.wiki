@@ -53,9 +53,11 @@ got the implementation for the map swap that happens upon gaining a new stage, t
 attempting to fix spawn location options, though headset wasn't charged, so most of it was theoretical, once the head set charged I tried to figure out the big issue of input mapping being a bitch and not remapping, but I realized that the issue is out of my knowledge base, and I'm gonna need help from unreal slackers. while waiting for a reply from unreal slackers, I started work on the UI stuff, and turns out its not that difficult. at least the menu isn't. still need input stuff to work before I can test it, but at least I have something 
 
 5/18/2022
+
 made the wrist UI functionality, have yet to test it. no response from unreal slackers, may need help from friends. 
 
 5/19/2022
+
 major motivation slump not fun.
 
 5/24/2022
