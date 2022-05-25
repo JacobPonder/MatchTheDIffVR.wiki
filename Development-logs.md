@@ -67,6 +67,7 @@ once I got that working it was smooth-ish sailing, tp between houses worked, and
 
 5/25/2022
 
+A lot of progress today. Got the Flowerpot puzzle working. mechanically and visually. I fixed missing audio on all puzzles. I fixed the door issues. Once the flowerpot was working, found that I was doing the solution check slightly wrong, but easily got it fixed. in doing this I was able to proceed, but found the stairs weren't appearing correctly yet. the crown puzzle was also not spawning the crow correctly 
 
-5/126/2022
+5/26/2022
 
