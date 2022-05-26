@@ -71,3 +71,13 @@ A lot of progress today. Got the Flowerpot puzzle working. mechanically and visu
 
 5/26/2022
 
+I Can see the light at the end of the MVP tunnel! Fixed the  stairs and the crown puzzle. fine tuned confirm buttons, and fixe most of the pickups(the crowbar is having rotation issues) found where the wrist UI is, and confirmed it works(just not at the right location. all puzzles are solvable!(minor rotation issues on one of them, but only need to click once to solve
+
+5/31/2022
+
+6/1/2022
+
+my B-day
+
+6/2/2022
+
