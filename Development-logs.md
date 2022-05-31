@@ -75,6 +75,8 @@ I Can see the light at the end of the MVP tunnel! Fixed the  stairs and the crow
 
 5/31/2022
 
+A good chunk of progress made today. fine tuned almost everything except for the ui and the ability to highlight puzzles. 
+
 6/1/2022
 
 my B-day
