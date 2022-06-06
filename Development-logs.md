@@ -85,8 +85,11 @@ my B-day
 
 Figured out that the attaching to component for the puzzles that were spawned in, were the reason for those parts to not highlight correctly. i fixed that, and am fine tuning locations for the multi-floor barrel puzzle, have yet to fix the UI Issue, but i have a direction to go
 
-6/7/2022
+6/6/2022
 
+Got the wrist menu aligned and mostly working, as well as all the puzzles working. now all that's left is the menu.
+
+6/7/2022
 
 6/8/2022-6/9/2022
 
