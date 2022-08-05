@@ -96,3 +96,7 @@ broke wrist menu, but the game is fully playable(just want simple fixes like get
 6/8/2022-6/9/2022
 
 Gdex volunteering hours
+
+8/5/2022
+
+playtesting by family, fix bugs updated assets, made a branch for this stretch
