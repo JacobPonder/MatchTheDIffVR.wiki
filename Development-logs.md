@@ -100,3 +100,11 @@ Gdex volunteering hours
 8/5/2022
 
 playtesting by family, fix bugs updated assets, made a branch for this stretch
+
+11/15/2022
+
+Wrist UI is working now, also wrote out short term plans for this strecth. goal is to get a full build, with all required features, done by end of year or February
+
+11/28/2022
+
+Fixed the barrel that is opened by the crowbar, and started the inventory indicators.
