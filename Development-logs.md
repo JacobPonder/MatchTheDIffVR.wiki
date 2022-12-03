@@ -108,3 +108,8 @@ Wrist UI is working now, also wrote out short term plans for this strecth. goal 
 11/28/2022
 
 Fixed the barrel that is opened by the crowbar, and started the inventory indicators.
+
+12/3/2022
+got the inventory indicators working, and made code for the "pause menu" (its just "press 'B' to return to main menu). will need to make instructions in the options menu
+
+
