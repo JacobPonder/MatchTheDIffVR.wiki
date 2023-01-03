@@ -112,4 +112,7 @@ Fixed the barrel that is opened by the crowbar, and started the inventory indica
 12/3/2022
 got the inventory indicators working, and made code for the "pause menu" (its just "press 'B' to return to main menu). will need to make instructions in the options menu
 
+1/3/2023
+made the instructions page in the options menu. pause menu solution wasn't working cause the button mapping wasn't updating again, will try again later.
+
 
