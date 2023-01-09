@@ -115,4 +115,5 @@ got the inventory indicators working, and made code for the "pause menu" (its ju
 1/3/2023
 made the instructions page in the options menu. pause menu solution wasn't working cause the button mapping wasn't updating again, will try again later.
 
-
+1/9/2023
+found the website used for the font of the title screen(https://flamingtext.com/), made more text
