@@ -117,3 +117,6 @@ made the instructions page in the options menu. pause menu solution wasn't worki
 
 1/9/2023
 found the website used for the font of the title screen(https://flamingtext.com/), made more text( fire anim blue on black fill, black outline1 BDAB05 outline 2)
+
+2/14/2023
+finally found a way to do the pause menu, now just need to get it working
