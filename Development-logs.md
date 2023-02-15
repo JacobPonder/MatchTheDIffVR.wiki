@@ -120,3 +120,6 @@ found the website used for the font of the title screen(https://flamingtext.com/
 
 2/14/2023
 finally found a way to do the pause menu, now just need to get it working
+
+2/15/2023
+"Quick" fix to the recurring buttons not binding issue, was mad, and now i just need to test to see if it worked
