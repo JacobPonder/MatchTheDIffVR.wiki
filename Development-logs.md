@@ -123,3 +123,6 @@ finally found a way to do the pause menu, now just need to get it working
 
 2/15/2023
 "Quick" fix to the recurring buttons not binding issue, was mad, and now i just need to test to see if it worked
+
+2/16/2023
+got the pause menu and parts of the main menu working, as well as fixed some other minor bugs. there are buttons that do nothing in the pause menu, but those can be implemented on a later date
