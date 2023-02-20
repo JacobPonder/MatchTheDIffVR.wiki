@@ -126,3 +126,6 @@ finally found a way to do the pause menu, now just need to get it working
 
 2/16/2023
 got the pause menu and parts of the main menu working, as well as fixed some other minor bugs. there are buttons that do nothing in the pause menu, but those can be implemented on a later date
+
+2/20/2023
+made the puzzles only interactable if you are on that part of the level, began the process of building the project. stopped at souls cave for reapplying textures/materials to materials/meshes.... this is hell
