@@ -139,3 +139,4 @@ re starting the building process.
 7/13/2023
 continuing the building process( packaging, then clearing a chunk of warnings)
 what was done today was making sure all materials are assigned to assets and removal of extra maps
+also found that when adding to .gitattributes, push it first, then everything else
