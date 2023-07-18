@@ -141,3 +141,5 @@ continuing the building process( packaging, then clearing a chunk of warnings)
 .pak files do not push bc its too big
 7/17/2023
 reattached materials to meshes for modular fantasy pack, my meshes, and souls cave 
+7/18/2023
+fixed souls cave MI, M and MF files
