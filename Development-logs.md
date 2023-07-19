@@ -143,3 +143,5 @@ continuing the building process( packaging, then clearing a chunk of warnings)
 reattached materials to meshes for modular fantasy pack, my meshes, and souls cave 
 7/18/2023
 fixed souls cave MI, M and MF files
+7/19/2023
+fixed rest of souls files and all of plant pack and my mesh files
