@@ -145,3 +145,5 @@ reattached materials to meshes for modular fantasy pack, my meshes, and souls ca
 fixed souls cave MI, M and MF files
 7/19/2023
 fixed rest of souls files and all of plant pack and my mesh files
+7/20/2023
+modular house, modcap basics, geometry,and indicator stuff
