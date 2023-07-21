@@ -147,3 +147,5 @@ fixed souls cave MI, M and MF files
 fixed rest of souls files and all of plant pack and my mesh files
 7/20/2023
 modular house, modcap basics, geometry,and indicator stuff
+7/21/2023
+final fixes
