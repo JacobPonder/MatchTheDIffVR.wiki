@@ -149,3 +149,5 @@ fixed rest of souls files and all of plant pack and my mesh files
 modular house, modcap basics, geometry,and indicator stuff
 7/21/2023
 final fixes
+7/24/2023
+added comments to c++ classes and puzzles
