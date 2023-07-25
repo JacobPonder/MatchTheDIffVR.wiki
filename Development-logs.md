@@ -151,3 +151,5 @@ modular house, modcap basics, geometry,and indicator stuff
 final fixes
 7/24/2023
 added comments to c++ classes and puzzles
+7/25/2023
+adding comments to rest of blueprints and renaming assets
