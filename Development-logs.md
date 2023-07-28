@@ -153,3 +153,5 @@ final fixes
 added comments to c++ classes and puzzles
 7/25/2023
 adding comments to rest of blueprints and renaming assets
+7/28/2023
+Good news: got exe to work on another computer. Bad news, it requires the .Pak file that refuses to upload to the repo
