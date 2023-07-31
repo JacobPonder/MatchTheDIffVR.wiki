@@ -155,3 +155,6 @@ added comments to c++ classes and puzzles
 adding comments to rest of blueprints and renaming assets
 7/28/2023
 Good news: got exe to work on another computer. Bad news, it requires the .Pak file that refuses to upload to the repo
+
+7/31/2023
+gathered intel on what i need to fix. realized it may be a bigger issue than i thought, so will need to merge wrist to main and create new branch
