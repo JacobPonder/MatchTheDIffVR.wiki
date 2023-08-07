@@ -158,3 +158,6 @@ Good news: got exe to work on another computer. Bad news, it requires the .Pak f
 
 7/31/2023
 gathered intel on what i need to fix. realized it may be a bigger issue than i thought, so will need to merge wrist to main and create new branch
+
+8/7/2023
+fixed most of the bugs found in the initial build. the missing outlines were, for some unknown reason, offset. so, after no luck finding out why this was, i hard coded a fix to it. I added the hand meshes to the ignore list for the point and click system(may need to figure out how to add the widget menus). and fixed the TP issue, though its should be altered to match the users height.
