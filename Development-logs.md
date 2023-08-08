@@ -161,3 +161,6 @@ gathered intel on what i need to fix. realized it may be a bigger issue than i t
 
 8/7/2023
 fixed most of the bugs found in the initial build. the missing outlines were, for some unknown reason, offset. so, after no luck finding out why this was, i hard coded a fix to it. I added the hand meshes to the ignore list for the point and click system(may need to figure out how to add the widget menus). and fixed the TP issue, though its should be altered to match the users height.
+
+8/8/2023
+started on revamping the TP location indicator system. may not compile, but its a start
