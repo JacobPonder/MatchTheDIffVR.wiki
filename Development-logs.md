@@ -164,3 +164,6 @@ fixed most of the bugs found in the initial build. the missing outlines were, fo
 
 8/8/2023
 started on revamping the TP location indicator system. may not compile, but its a start
+
+8/9/2023
+cleared out most bugs
