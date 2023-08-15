@@ -173,3 +173,5 @@ wrap up bugs for new tp system. having trust issues, with unreal crashing, so i 
 
 8/14/2023
 that didn't work, so I'm reverting and checking the ship build
+8/15/2023
+checked the new ship build, fixed bugs related and will make a new ship tomorrow
