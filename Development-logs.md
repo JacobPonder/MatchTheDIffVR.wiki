@@ -179,3 +179,6 @@ checked the new ship build, fixed bugs related and will make a new ship tomorrow
 
 8/22/2023
 fixing issue with checking button, would have made a build, but stashing takes too long, so fixing a typo took too long. 
+
+9/4/2023
+checked ship 5, all clear, ready for pre-alpha
